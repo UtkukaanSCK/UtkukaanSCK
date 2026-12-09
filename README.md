@@ -1,6 +1,6 @@
 ### Hi, I'm Utku Kaan 👋
 
-Student building small, fast software: a desktop browser in Rust, a web video
+Student which building small, fast software: a desktop browser in Rust, a web video
 player that explains itself on a bad network, and tools for working with
 Claude Code. I write down what I measure instead of what I hope.
 
