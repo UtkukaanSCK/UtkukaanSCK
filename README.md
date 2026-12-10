@@ -1,7 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Utku Kaan Saçak. Student building a browser, a video player and tools for Claude Code. A timeline shows each project as a clip, from its first commit to its latest push: Arena in late August 2026, X-Player from August to October, X-Player Desktop from September to October, and Taser from November to today." src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <img alt="Utku Kaan Saçak. Student building a browser, a video player and tools for Claude Code. Stars, public repositories, followers, contributions in the last year and languages, updated every day." src="assets/card-light.svg" width="100%">
 </picture>
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=UtkukaanSCK&label=Profile%20views&color=4462e8&style=flat-square">
 
 ### [Taser](https://github.com/UtkukaanSCK/Taser-Browser)
 
@@ -26,4 +28,4 @@ A Claude Code skill that builds 2 to 4 competing solutions to one spec in
 parallel git worktrees, then compares them with real numbers.
 
 <sub>Mostly Rust and TypeScript, with React, Electron, WebView2, ffmpeg and Vite.
-The timeline above is drawn by <a href="build/make_header.mjs">build/make_header.mjs</a>.</sub>
+The card above is drawn every day by <a href="build/make_card.mjs">build/make_card.mjs</a>.</sub>
