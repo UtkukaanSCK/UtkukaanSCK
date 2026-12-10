@@ -1,18 +1,29 @@
-### Hi, I'm Utku Kaan 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Utku Kaan Saçak. Student building a browser, a video player and tools for Claude Code. A timeline shows each project as a clip, from its first commit to its latest push: Arena in late August 2026, X-Player from August to October, X-Player Desktop from September to October, and Taser from November to today." src="assets/header-light.svg" width="100%">
+</picture>
 
-Student which building small, fast software: a desktop browser in Rust, a web video
-player that explains itself on a bad network, and tools for working with
-Claude Code. I write down what I measure instead of what I hope.
+### [Taser](https://github.com/UtkukaanSCK/Taser-Browser)
 
-#### Projects
+A light, minimal desktop browser for Windows, written in Rust on WebView2 with
+only `wry` and `tao`. HTTPS-only, tracking parameters stripped before a page
+loads, and Manifest V3 extensions from the Chrome Web Store.
 
-| Project | What it is |
-| --- | --- |
-| **[Taser](https://github.com/UtkukaanSCK/Taser-Browser)** | Light, minimal desktop browser for Windows in Rust on WebView2, built with `wry` + `tao` only. HTTPS-only, tracking parameters stripped, Manifest V3 extensions from the Chrome Web Store. |
-| **[X-Player](https://github.com/UtkukaanSCK/X-Player)** | Embeddable React video player for MP4, WebM and HLS that watches whether playback really advances, retries on its own and says what is wrong in plain language. [Live demo](https://utkukaansck.github.io/X-Player/) |
-| **[X-Player Desktop](https://github.com/UtkukaanSCK/X-Player-App)** | Electron app around X-Player that opens any video file: an ffprobe/ffmpeg gateway plays it directly or streams it as HLS on demand. |
-| **[Arena](https://github.com/UtkukaanSCK/Arena)** | Claude Code skill that races 2–4 complete, competing solutions to one spec in parallel git worktrees and compares them with real numbers. |
+### [X-Player](https://github.com/UtkukaanSCK/X-Player)
 
-#### Tools
+An embeddable React video player for MP4, WebM and HLS. It watches whether
+playback really advances, retries on its own, and says what is wrong in plain
+language. [Try it on a slow connection](https://utkukaansck.github.io/X-Player/).
 
-Rust · TypeScript · React · Electron · WebView2 · ffmpeg / HLS · Vite · Vitest · Tailwind CSS · Python
+### [X-Player Desktop](https://github.com/UtkukaanSCK/X-Player-App)
+
+An Electron app that opens any video file with X-Player. An ffprobe and ffmpeg
+gateway plays the file as it is, or streams it as HLS on demand.
+
+### [Arena](https://github.com/UtkukaanSCK/Arena)
+
+A Claude Code skill that builds 2 to 4 competing solutions to one spec in
+parallel git worktrees, then compares them with real numbers.
+
+<sub>Mostly Rust and TypeScript, with React, Electron, WebView2, ffmpeg and Vite.
+The timeline above is drawn by <a href="build/make_header.mjs">build/make_header.mjs</a>.</sub>
