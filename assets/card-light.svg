@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" aria-labelledby="t d">
 <title id="t">Utku Kaan Saçak</title>
-<desc id="d">Student building a browser, a video player and tools for Claude Code. 9 stars, 4 public repositories, 3 followers, 517 contributions in the last year. Languages: Rust 75%, JavaScript 11%, TypeScript 10%, CSS 2.3%, Other 2.2%.</desc>
+<desc id="d">Student building a browser, a video player and tools for Claude Code. 9 stars, 4 public repositories, 3 followers, 251 contributions in the last year. Languages: Rust 76%, JavaScript 10%, TypeScript 9.3%, CSS 2.5%, Other 2.4%.</desc>
 <style>
   text { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; font-variant-numeric: tabular-nums; }
   .name { font-size: 50px; font-weight: 700; letter-spacing: -1.4px; fill: #1A1D2E; }
@@ -20,18 +20,18 @@
   <text class="label" x="260" y="208">public repositories</text><line x1="460" y1="150" x2="460" y2="206" stroke="#DDE1EE"/>
   <text class="num" x="480" y="186">3</text>
   <text class="label" x="480" y="208">followers</text><line x1="680" y1="150" x2="680" y2="206" stroke="#DDE1EE"/>
-  <text class="num" x="700" y="186">517</text>
+  <text class="num" x="700" y="186">251</text>
   <text class="label" x="700" y="208">contributions in the last year</text>
 <rect x="40" y="246" width="880" height="8" rx="4" fill="#E7EAF4"/>
-<g clip-path="url(#bar)"><rect x="40.0" y="246" width="657.5" height="8" fill="#dea584"/><rect x="697.5" y="246" width="92.7" height="8" fill="#f1e05a"/><rect x="790.2" y="246" width="89.9" height="8" fill="#3178c6"/><rect x="880.1" y="246" width="20.4" height="8" fill="#663399"/><rect x="900.5" y="246" width="19.5" height="8" fill="#5D637F"/></g>
+<g clip-path="url(#bar)"><rect x="40.0" y="246" width="665.9" height="8" fill="#dea584"/><rect x="705.9" y="246" width="89.4" height="8" fill="#f1e05a"/><rect x="795.3" y="246" width="81.7" height="8" fill="#3178c6"/><rect x="877.1" y="246" width="21.9" height="8" fill="#663399"/><rect x="899.0" y="246" width="21.0" height="8" fill="#5D637F"/></g>
   <circle cx="45.0" cy="277" r="5" fill="#dea584"/>
-  <text class="legend" x="56.0" y="282">Rust 75%</text>
+  <text class="legend" x="56.0" y="282">Rust 76%</text>
   <circle cx="151.8" cy="277" r="5" fill="#f1e05a"/>
-  <text class="legend" x="162.8" y="282">JavaScript 11%</text>
+  <text class="legend" x="162.8" y="282">JavaScript 10%</text>
   <circle cx="307.2" cy="277" r="5" fill="#3178c6"/>
-  <text class="legend" x="318.2" y="282">TypeScript 10%</text>
-  <circle cx="462.6" cy="277" r="5" fill="#663399"/>
-  <text class="legend" x="473.6" y="282">CSS 2.3%</text>
-  <circle cx="569.4" cy="277" r="5" fill="#5D637F"/>
-  <text class="legend" x="580.4" y="282">Other 2.2%</text>
+  <text class="legend" x="318.2" y="282">TypeScript 9.3%</text>
+  <circle cx="470.7" cy="277" r="5" fill="#663399"/>
+  <text class="legend" x="481.7" y="282">CSS 2.5%</text>
+  <circle cx="577.5" cy="277" r="5" fill="#5D637F"/>
+  <text class="legend" x="588.5" y="282">Other 2.4%</text>
 </svg>
